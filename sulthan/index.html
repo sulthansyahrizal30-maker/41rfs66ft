@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#120b17">
+  <title>For Medina — 26.11.2026</title>
+  <meta name="description" content="A little birthday universe made for Medina Ayu Prameswari.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader" class="loader">
+    <div class="loader-heart">♥</div>
+    <p>something little is waiting for you...</p>
+  </div>
+
+  <button id="musicBtn" class="music-btn" aria-label="Putar musik" title="Musik">
+    <span>♪</span>
+  </button>
+
+  <main id="app" class="app">
+    <section class="hero section">
+      <div class="stars"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">26 • 11 • 2026</p>
+        <h1>haii, <span>my sweaties rollade</span></h1>
+        <p class="hero-sub">ada sesuatu kecil yang aku bikin khusus buat kamu.</p>
+        <button class="primary-btn scroll-btn" data-target="gift">open this little thing <span>↓</span></button>
+      </div>
+      <div class="scroll-hint">scroll pelan-pelan ↓</div>
+    </section>
+
+    <section id="gift" class="section gift-section">
+      <div class="container center reveal">
+        <p class="eyebrow">01 — a little surprise</p>
+        <h2>sebelum lanjut...</h2>
+        <p class="muted">coba buka dulu hadiahnya.</p>
+        <button id="giftBox" class="gift-box" aria-label="Buka hadiah">
+          <span class="lid"></span><span class="ribbon-v"></span><span class="ribbon-h"></span><span class="box"></span>
+          <span class="gift-spark">✦</span>
+        </button>
+        <p id="giftHint" class="hint">tap / click the gift</p>
+        <div id="giftMessage" class="gift-message">
+          <span>🎂</span>
+          <h3>happy birthday, Medina.</h3>
+          <p>hari ini, dunia sedikit lebih spesial karena ada kamu di dalamnya.</p>
+          <button class="text-btn scroll-btn" data-target="birthday">lanjut →</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="birthday" class="section birthday-section">
+      <div class="container birthday-grid reveal">
+        <div>
+          <p class="eyebrow">02 — today is yours</p>
+          <h2>Happy Birthday,<br><em>Medina Ayu Prameswari.</em></h2>
+          <p class="lead">26 November 2026</p>
+        </div>
+        <div class="birthday-card">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="big-heart">♥</div>
+          <p>may this new chapter<br>be gentle with you.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="things" class="section things-section">
+      <div class="container reveal">
+        <p class="eyebrow">03 — our little things</p>
+        <h2>hal-hal kecil yang<br><em>berarti besar.</em></h2>
+        <div class="things-grid">
+          <article class="thing"><span>01</span><h3>your random messages</h3><p>Pesan kecil dari kamu kadang bisa mengubah satu hari yang biasa jadi terasa jauh lebih menyenangkan.</p></article>
+          <article class="thing"><span>02</span><h3>our silly moments</h3><p>Nggak harus selalu momen besar. Hal random, candaan receh, dan obrolan nggak jelas juga tetap jadi bagian favorit.</p></article>
+          <article class="thing"><span>03</span><h3>the waiting</h3><p>Jarak mengajarkan satu hal: ada seseorang yang tetap layak ditunggu, bahkan ketika kita nggak bisa berada di tempat yang sama.</p></article>
+          <article class="thing"><span>04</span><h3>still choosing us</h3><p>Di antara kesibukan dan jarak, kita tetap punya cerita yang terus berjalan. Pelan-pelan, tapi nyata.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ldr" class="section ldr-section">
+      <div class="container reveal">
+        <p class="eyebrow">04 — miles apart, still close.</p>
+        <div class="ldr-head">
+          <div><h2>different places.<br><em>same sky.</em></h2></div>
+          <p>Jarak cuma menjelaskan posisi.<br>Bukan seberapa dekat seseorang di hati.</p>
+        </div>
+        <div class="distance">
+          <div class="person"><div class="pin">●</div><small>YOU</small><strong>somewhere here</strong></div>
+          <div class="route"><span></span><div class="plane">✈</div></div>
+          <div class="person right"><div class="pin">●</div><small>MEDINA</small><strong>somewhere there</strong></div>
+        </div>
+        <p class="quote">“Different places. Same sky. One story.”</p>
+      </div>
+    </section>
+
+    <section id="letter" class="section letter-section">
+      <div class="container center reveal">
+        <p class="eyebrow">05 — a letter for you</p>
+        <h2>open when you're ready.</h2>
+        <button id="envelope" class="envelope" aria-label="Buka surat">
+          <div class="env-back"></div><div class="paper"><span>for Medina</span></div><div class="flap"></div><div class="seal">♥</div>
+        </button>
+        <p class="hint">tap the envelope</p>
+      </div>
+    </section>
+
+    <div id="letterModal" class="modal" aria-hidden="true">
+      <div class="modal-backdrop"></div>
+      <article class="letter">
+        <button class="close" id="closeLetter" aria-label="Tutup">×</button>
+        <p class="eyebrow">for my sweaties rollade</p>
+        <h2>Selamat ulang tahun, sayang.</h2>
+        <div class="letter-body">
+          <p>Aku sebenarnya masih bingung harus mulai dari mana, karena ada banyak banget hal yang pengen aku bilang ke kamu.</p>
+          <p>Tapi kalau hari ini aku cuma boleh bilang satu hal, aku mau bilang kalau aku bersyukur banget bisa kenal kamu dan punya kamu di hidupku.</p>
+          <p>Kamu mungkin nggak selalu sadar, tapi keberadaan kamu bisa bikin hari-hariku terasa berbeda. Bahkan ketika kita lagi jauh dan nggak bisa ketemu, tetap ada rasa “pulang” setiap kali ngobrol sama kamu.</p>
+          <p>Di umur kamu yang baru ini, aku berharap banyak hal baik datang ke hidup kamu. Semoga langkah kamu dimudahkan, semoga kamu selalu punya alasan untuk tersenyum, dan semoga hal-hal yang kamu doakan pelan-pelan menemukan jalannya.</p>
+          <p>Aku nggak bisa janji semuanya bakal selalu sempurna. Tapi aku bisa berharap supaya kita terus punya banyak kesempatan buat bikin cerita baru. Nggak harus mewah. Nggak harus selalu dekat. Yang penting, tetap ada kita di dalam ceritanya.</p>
+          <p>Selamat ulang tahun, Medina. ❤️<br>Semoga tahun ini jadi salah satu tahun terbaik dalam hidup kamu.</p>
+          <p class="signature">stay happy, my sweaties rollade.<br>and please remember... you are loved. ❤️</p>
+        </div>
+      </article>
+    </div>
+
+    <section id="story" class="section story-section">
+      <div class="container reveal">
+        <p class="eyebrow">06 — our little story</p>
+        <h2>belum selesai.<br><em>just getting started.</em></h2>
+        <div class="timeline">
+          <div class="timeline-item"><span>01</span><div><small>then</small><h3>we met.</h3><p>Awalnya mungkin sederhana. Tapi dari hal sederhana itu, lahir cerita yang nggak sederhana.</p></div></div>
+          <div class="timeline-item"><span>02</span><div><small>now</small><h3>we're here.</h3><p>Masih belajar memahami, masih belajar menjaga, dan masih sama-sama berusaha.</p></div></div>
+          <div class="timeline-item"><span>03</span><div><small>next</small><h3>more chapters.</h3><p>Masih banyak tempat, percakapan, tawa, dan hari ulang tahun yang belum kita lewati.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cinematic">
+      <div class="cinematic-bg"></div>
+      <div class="container center reveal">
+        <p class="eyebrow">07 — one more thing</p>
+        <p class="cinema-line">kalau jarak bisa bicara,<br>mungkin dia akan bilang...</p>
+        <h2>“sabar ya.<br><em>nanti juga ketemu.</em>”</h2>
+        <p class="muted">until then, keep looking at the same sky.</p>
+      </div>
+    </section>
+
+    <section id="surprise" class="section final-section">
+      <div class="container center reveal">
+        <p class="eyebrow">08 — the last surprise</p>
+        <h2>there's one more thing.</h2>
+        <p class="muted">kalau kamu sudah sampai sini, berarti kamu siap.</p>
+        <button id="openGate" class="primary-btn">open the final door ✦</button>
+      </div>
+    </section>
+
+    <div id="gateModal" class="modal" aria-hidden="true">
+      <div class="modal-backdrop"></div>
+      <div class="gate-card">
+        <button class="close" id="closeGate" aria-label="Tutup">×</button>
+        <div class="gate-icon">🔐</div>
+        <p class="eyebrow">private little surprise</p>
+        <h2>one password.</h2>
+        <p class="muted">Masukkan password untuk membuka halaman terakhir.</p>
+        <div class="password-row">
+          <input id="passwordInput" type="password" inputmode="text" autocomplete="off" placeholder="type it here..." aria-label="Password">
+          <button id="submitPassword" class="primary-btn">unlock</button>
+        </div>
+        <p id="passwordError" class="error" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <section id="success" class="section success-section" hidden>
+      <div class="container center reveal">
+        <div class="success-heart">♥</div>
+        <p class="eyebrow">you made it.</p>
+        <h2>happy birthday,<br><em>Medina.</em></h2>
+        <p class="lead">Sekarang ada satu halaman terakhir yang sudah disiapkan khusus buat kamu.</p>
+        <a id="canvaLink" class="primary-btn link-btn" href="#" target="_blank" rel="noopener">open the final surprise ↗</a>
+        <p class="small-note">Link Canva bisa diganti nanti di <code>script.js</code>.</p>
+      </div>
+    </section>
+  </main>
+
+  <audio id="bgMusic" preload="none" loop>
+    <source src="assets/music/birthday.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
